@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TechOnDemand — Brazilian Tech Talent</title>
+  <meta name="description" content="We connect top Brazilian developers with companies in the US, Canada and Europe. Staff augmentation, dedicated teams and Salesforce specialists." />
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f172a;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#071029 0%, #071a2b 100%);color:#e6eef6}
+    .container{max-width:1100px;margin:0 auto;padding:32px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0ea5a3);display:flex;align-items:center;justify-content:center;font-weight:700;color:#052023}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:40px 0}
+    h1{font-size:32px;margin:0 0 12px 0}
+    p.lead{color:var(--muted);margin:0 0 20px 0;line-height:1.5}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:#012528;padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .card{background:var(--card);padding:22px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .services{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .service{background:var(--glass);padding:12px 14px;border-radius:10px;color:var(--muted);font-weight:600}
+    .about{display:flex;gap:20px;align-items:center;margin-top:28px}
+    .about img{width:140px;height:140px;border-radius:10px;object-fit:cover}
+    footer{border-top:1px solid rgba(255,255,255,0.03);margin-top:40px;padding-top:20px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    .small{font-size:13px}
+    /* Form styles */
+    form.simple-form{display:flex;flex-direction:column;gap:12px}
+    input, textarea, select{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px;border-radius:8px;color:inherit}
+    label{font-size:13px;color:var(--muted)}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.card{margin-top:18px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">TD</div>
+        <div>
+          <div style="font-weight:800">TechOnDemand</div>
+          <div style="font-size:12px;color:var(--muted)">Brazilian tech talent for global teams</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Top Brazilian tech talent, delivered to your team</h1>
+        <p class="lead">We connect vetted developers, QA, DevOps and Salesforce experts with companies in the US, Canada and Europe — fast onboarding, flexible terms and competitive rates.</p>
+        <div class="cta">
+          <button class="btn" onclick="openForm()">Hire Talent</button>
+          <a class="btn ghost" href="#about">Learn more</a>
+        </div>
+
+        <div class="card" style="margin-top:20px">
+          <div style="font-weight:700">Why choose Brazilian talent</div>
+          <div style="color:var(--muted);margin-top:8px">English-proficient engineers • Competitive rates • Favorable time-zone overlap • Strong delivery culture</div>
+          <div class="services" aria-hidden="true">
+            <div class="service">Fullstack</div>
+            <div class="service">Backend</div>
+            <div class="service">QA & Automation</div>
+            <div class="service">DevOps</div>
+            <div class="service">Data</div>
+            <div class="service">Salesforce</div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <div style="font-weight:800;margin-bottom:8px">Quick intake</div>
+          <div style="color:var(--muted);font-size:14px;margin-bottom:14px">Tell us about the role and we’ll send 2–3 vetted profiles within 72 hours.</div>
+
+          <!-- Replace the action URL below with your ClickUp form link. -->
+          <form class="simple-form" id="intakeForm" method="GET" action="REPLACE_WITH_CLICKUP_FORM_URL">
+            <label for="company">Company</label>
+            <input id="company" name="company" placeholder="Acme Corp" required />
+
+            <label for="role">Role / Title</label>
+            <input id="role" name="role" placeholder="Senior Fullstack Developer" required />
+
+            <label for="seniority">Seniority</label>
+            <select id="seniority" name="seniority">
+              <option>Junior</option>
+              <option>Pleno</option>
+              <option selected>Senior</option>
+              <option>Lead/Architect</option>
+            </select>
+
+            <label for="contact">Contact email</label>
+            <input id="contact" name="contact" type="email" placeholder="you@company.com" required />
+
+            <button type="submit" class="btn">Send inquiry</button>
+          </form>
+
+          <div style="font-size:13px;color:var(--muted);margin-top:12px">Or schedule a call: <a style="color:var(--accent);text-decoration:none" href="#contact">book here</a></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="services">
+      <h2 style="margin-top:6px">Services</h2>
+      <p class="lead">Staff augmentation • Dedicated teams • Short-term pilots • Salesforce development and migrations • QA and automation</p>
+    </section>
+
+    <section id="about" class="about">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=0a8b7a1b6d7f6d9f0e2f6b4f0b6c9e2a" alt="Carolina" />
+      <div>
+        <h3>About</h3>
+        <p class="lead">I'm Carolina — founder of TechOnDemand. I specialize in connecting skilled Brazilian tech professionals with international teams. With years of experience in recruitment and Salesforce projects, I ensure a fast and reliable match between companies and talent.</p>
+        <div style="margin-top:10px;color:var(--muted);font-size:14px">Based in Brazil • English-friendly • Focus on quality and retention</div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h3>Contact</h3>
+      <p class="lead">Prefer a quick call? Schedule or message me directly.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" href="mailto:carolina@example.com">carolina@example.com</a>
+        <a class="btn ghost" href="https://wa.me/5511999999999">WhatsApp</a>
+        <a class="btn ghost" href="#" onclick="openForm()">Open intake form</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small">© TechOnDemand — Carolina dos Reis Sezefredo</div>
+      <div class="small">Built for launching quickly — replace the form action with your ClickUp form URL</div>
+    </footer>
+  </div>
+
+  <script>
+    function openForm(){
+      const url = document.getElementById('intakeForm').action;
+      if(!url || url === 'REPLACE_WITH_CLICKUP_FORM_URL'){
+        alert('Substitua a URL do form pelo link do seu ClickUp form antes de abrir.');
+        return;
+      }
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
